@@ -16,7 +16,11 @@
 
 ## Most players do not need this page
 
-The easiest way to play is the free modpack. It installs the mod and everything it needs, and your launcher keeps it up to date:
+The easiest way to play is **Tarkraft Launcher**. Get it from the Microsoft Store on Windows, sign in and press Play: it installs Minecraft, Fabric and the modpack and joins the server. On macOS and Linux, [download Tarkraft Launcher from the website](https://shiftingkill.github.io/escape-from-tarkraft/#launcher).
+
+<a href="https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US"><img src="https://img.shields.io/badge/Tarkraft%20Launcher-Microsoft%20Store-0078d4?style=for-the-badge" alt="Tarkraft Launcher on the Microsoft Store"></a>
+
+Or install the free modpack, which installs the mod and everything it needs, and your launcher keeps it up to date:
 
 <a href="https://modrinth.com/modpack/escape-from-tarkraft"><img src="https://img.shields.io/modrinth/dt/escape-from-tarkraft?style=for-the-badge&logo=modrinth&logoColor=white&label=Modpack%20on%20Modrinth&color=1bd96a" alt="Modpack on Modrinth"></a>
 <a href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft"><img src="https://img.shields.io/curseforge/dt/886757?style=for-the-badge&logo=curseforge&logoColor=white&label=Modpack%20on%20CurseForge&color=f16436" alt="Modpack on CurseForge"></a>
@@ -41,6 +45,7 @@ The mod is client-side and only does something on the Escape From Tarkraft serve
 ## Links
 
 - [Website](https://shiftingkill.github.io/escape-from-tarkraft/) with screenshots, how to play and FAQ
+- [Tarkraft Launcher on the Microsoft Store](https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US), the one-click install on Windows
 - [Discord](https://discord.gg/7KVa7nMUbP) for news, support, bug reports and finding a squad
 - Modrinth: [modpack](https://modrinth.com/modpack/escape-from-tarkraft) · [client mod](https://modrinth.com/mod/escape-from-tarkraft-mod) · [server](https://modrinth.com/server/escape-from-tarkraft-online)
 - CurseForge: [modpack](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft) · [client mod](https://www.curseforge.com/minecraft/mc-mods/escape-from-tarkraft-client)
