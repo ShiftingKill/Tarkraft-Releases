@@ -16,7 +16,7 @@
 
 ## Most players do not need this page
 
-The easiest way to play is **Tarkraft Launcher**. Get it from the Microsoft Store on Windows, sign in and press Play: it installs Minecraft, Fabric and the modpack and joins the server. On macOS and Linux, [download Tarkraft Launcher from the website](https://shiftingkill.github.io/escape-from-tarkraft/#launcher).
+The easiest way to play is **Tarkraft Launcher**. Get it from the Microsoft Store on Windows, sign in and press Play: it installs Minecraft, Fabric and the modpack and joins the server. On macOS and Linux, [download Tarkraft Launcher from the website](https://tarkraft.net/#launcher).
 
 <a href="https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US"><img src="https://img.shields.io/badge/Tarkraft%20Launcher-Microsoft%20Store-0078d4?style=for-the-badge" alt="Tarkraft Launcher on the Microsoft Store"></a>
 
@@ -38,13 +38,13 @@ Releases are numbered. `Release 59` is the jar `eft-mod-1.21.11+release.59.jar`,
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.18.2 or newer for **Minecraft Java Edition 1.21.11**.
 2. Download the latest `eft-mod-...jar` from [Releases](https://github.com/ShiftingKill/Tarkraft-Releases/releases/latest) and put it in your `mods` folder.
 3. Put [Fabric API](https://modrinth.com/mod/fabric-api) for 1.21.11 in the same folder.
-4. Launch the game and join the server `138.2.231.254` (US West).
+4. Launch the game and join the server `play.tarkraft.net` (US West).
 
 The mod is client-side and only does something on the Escape From Tarkraft server. Java 21 is required; the Minecraft launcher ships it.
 
 ## Links
 
-- [Website](https://shiftingkill.github.io/escape-from-tarkraft/) with screenshots, how to play and FAQ
+- [Website](https://tarkraft.net/) with screenshots, how to play and FAQ
 - [Tarkraft Launcher on the Microsoft Store](https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US), the one-click install on Windows
 - [Discord](https://discord.gg/7KVa7nMUbP) for news, support, bug reports and finding a squad
 - Modrinth: [modpack](https://modrinth.com/modpack/escape-from-tarkraft) · [client mod](https://modrinth.com/mod/escape-from-tarkraft-mod) · [server](https://modrinth.com/server/escape-from-tarkraft-online)
