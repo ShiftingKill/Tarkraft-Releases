@@ -45,6 +45,8 @@ The mod is client-side and only does something on the Escape From Tarkraft serve
 ## Links
 
 - [Website](https://tarkraft.net/) with screenshots, how to play and FAQ
+- [Wiki](https://tarkraft.net/wiki/) for maps, weapons, ammo, armor, traders, quests and the hideout
+- [Store](https://store.tarkraft.net/) for optional cosmetics, ranks and TarkCoins that support the server
 - [Tarkraft Launcher on the Microsoft Store](https://apps.microsoft.com/detail/9n2xhvc13n74?hl=en-US&gl=US), the one-click install on Windows
 - [Discord](https://discord.gg/7KVa7nMUbP) for news, support, bug reports and finding a squad
 - Modrinth: [modpack](https://modrinth.com/modpack/escape-from-tarkraft) · [client mod](https://modrinth.com/mod/escape-from-tarkraft-mod) · [server](https://modrinth.com/server/escape-from-tarkraft-online)
